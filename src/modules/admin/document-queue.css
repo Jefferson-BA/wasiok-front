@@ -1,0 +1,34 @@
+﻿.verification-list { display: grid; gap: 5px; }
+.verification-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-align: left;
+}
+ .verification-entry:hover { background: var(--sage); color: var(--pine); }
+.verification-entry svg { flex: none; }
+.verification-entry .muted { font-size: .8rem; }
+.verification-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  border-bottom: 1px solid var(--line);
+}
+.verification-tabs button {
+  min-height: 42px;
+  padding: 6px 8px;
+  border-bottom: 2px solid transparent;
+  text-align: left;
+  color: var(--muted);
+}
+.verification-tabs button[aria-pressed="true"] {
+  border-color: var(--pine);
+  color: var(--pine);
+  font-weight: 650;
+}
+

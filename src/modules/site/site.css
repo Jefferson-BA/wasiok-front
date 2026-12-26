@@ -1,0 +1,59 @@
+﻿.public-title { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; letter-spacing: -.055em; }
+h1.public-title { font-size: clamp(2.7rem, 6vw, 5rem); }
+h2.public-title { font-size: clamp(2.15rem, 4.3vw, 3.6rem); }
+.hero { background: #ecf0e6; border-bottom: 1px solid var(--line); }
+.hero-grid { display: grid; grid-template-columns: .94fr 1fr; align-items: center; gap: clamp(20px, 5vw, 75px); padding-block: clamp(32px, 6vw, 86px); }
+.hero-label { display: flex; align-items: center; gap: 7px; align-self: flex-start; color: var(--pine); font-size: .83rem; font-weight: 650; }
+.hero h1 { font: 500 clamp(3rem, 5.8vw, 5.3rem)/.99 Georgia, 'Times New Roman', serif; letter-spacing: -.072em; }
+.hero h1 em { color: var(--pine); }
+.hero-copy > p, .home-owner p { color: var(--muted); font-size: 1.02rem; line-height: 1.65; max-width: 44ch; }
+.hero-actions { gap: 16px; margin-top: 4px; }
+.hero-image { height: clamp(300px, 37vw, 520px); overflow: hidden; border-radius: 5px 70px 5px 5px; background: var(--sage); }
+.home-guide { padding-block: clamp(44px, 7vw, 92px); }
+.home-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(15px, 4vw, 50px); margin-top: 21px; }
+.home-steps > div { display: grid; align-content: start; gap: 9px; padding-top: 17px; border-top: 1px solid #ccd9cc; }
+.home-steps svg { color: var(--pine); }
+.home-steps p { color: var(--muted); font-size: .95rem; line-height: 1.55; }
+.home-owner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(20px, 6vw, 82px); border-top: 1px solid var(--line); }
+.home-owner-image { height: clamp(230px, 30vw, 405px); overflow: hidden; border-radius: 5px 5px 5px 55px; }
+.explore-intro { padding-block: clamp(30px, 5vw, 62px); background: #edf1e8; border-bottom: 1px solid var(--line); }
+.explore-intro .stack { gap: 10px; }
+.explore-intro p:not(.field-error) { color: var(--muted); }
+.catalog-form { display: grid; gap: 12px; margin-top: 10px; padding: clamp(12px, 2vw, 24px); background: var(--white); border-radius: var(--radius); border: 1px solid var(--line); }
+.catalog-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto auto; gap: 10px; align-items: end; }
+.catalog-fields > button { min-height: 46px; }
+.catalog-form .advanced { margin-top: 0; padding-inline: 0; }
+.information-page { max-width: 800px; }
+.site-footer { background: #203d30; color: #e9efe8; }
+.site-footer .wordmark { color: #fff; }
+.site-footer .wordmark > span:first-child { background: #376350; }
+.site-footer .wordmark-dot { color: #adc4a8; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 22px; padding-block: 46px 34px; }
+.footer-brand p { margin-top: 13px; max-width: 25ch; }
+.footer-grid nav, .footer-contact, .footer-contact address { display: grid; align-content: start; gap: 7px; font-style: normal; }
+.footer-grid h2 { font: 680 1rem/1.2 'Segoe UI', sans-serif; letter-spacing: 0; margin-bottom: 5px; color: #fff; }
+.footer-grid p, .footer-grid nav a, .footer-contact address { color: #d3e1d8; font-size: .88rem; }
+.footer-grid a:hover { color: white; text-decoration: underline; text-underline-offset: 4px; }
+.footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; border-top: 1px solid #577065; padding-block: 15px 21px; color: #d3e1d8; font-size: .79rem; }
+
+@media (max-width: 840px) {
+  .catalog-fields { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .catalog-fields button:last-child { grid-column: span 2; }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 740px) {
+  .hero-grid, .home-owner { grid-template-columns: 1fr; }
+  .hero-grid { gap: 25px; }
+  .hero-image { height: clamp(205px, 61vw, 400px); border-top-right-radius: 42px; }
+  .desktop-break { display: none; }
+  .home-owner-image { border-bottom-left-radius: 35px; }
+  .home-steps { gap: 12px; }
+}
+@media (max-width: 540px) {
+  .home-steps { grid-template-columns: 1fr; }
+  .home-steps > div { grid-template-columns: 27px 1fr; gap: 5px 9px; }
+  .home-steps p { grid-column: 2; }
+  .catalog-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-contact { grid-column: 1 / -1; }
+}
